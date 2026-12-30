@@ -10,6 +10,9 @@
 # PS1='[\u@\h \W]\$ '
 
 alias als='nano ~/.bashrc'
+
+alias refresh='source ~/.bashrc'
+
 alias cd..='cd ..'
 
 alias clr='clear'
