@@ -1,1 +1,1 @@
-sudo pacman -S plasma-meta kde-system-meta kio-admin kio-extras ark bluez bluez-openrc bluez-utils konsole dolphin nano fastfetch jq bash-completion sddm-openrc --needed && sudo rc-update add sddm default && sudo rc-update add bluetoothd default && sudo rc-service sddm start
+sudo pacman -S plasma-meta kde-system-meta kio-admin kio-extras ark bluez bluez-openrc bluez-utils konsole dolphin nano fastfetch jq bash-completion sddm-openrc --needed && sudo rc-update add sddm default && sudo rc-update add bluetoothd default && sudo reboot
